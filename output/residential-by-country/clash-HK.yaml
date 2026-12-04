@@ -9,17 +9,17 @@ proxies:
   port: 443
   udp: true
   type: hysteria2
-  password: 526a1128-7487-11ee-9bca-f23c913c8d2b
-  sni: d38a8fb8-tpneo0-tpw4i4-1pckg.nw4.hyhuawei.com
+  password: 9d80dd14-ac44-11ee-a116-f23c9164ca5d
+  sni: 95b2376e-tpneo0-twjnjx-1q9g2.nw4.hyhuawei.com
   skip-cert-verify: false
 - name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
-  server: 5641sdds.df6h451rh.xin
+  server: 119.236.249.180
   port: 443
   udp: true
-  type: anytls
-  password: 0324fbc29561
-  sni: images.ctfassets.net
-  skip-cert-verify: true
+  type: hysteria2
+  password: 3437f34e-1b77-11eb-8684-f23c913c8d2b
+  sni: dbf9ecf7-tpneo0-unh4sc-xm0q.hk3.hyhuawei.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
