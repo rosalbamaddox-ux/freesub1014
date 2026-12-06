@@ -13,10 +13,10 @@
     {
       "type": "shadowsocks",
       "tag": "🇹🇷 土耳其 (Turkey) 02 - xiaohe",
-      "server": "tr.subscriptionservice.ir",
-      "server_port": 2089,
+      "server": "194.87.41.228",
+      "server_port": 443,
       "method": "chacha20-ietf-poly1305",
-      "password": "T199MCnogZBKi0QJdcSgUnoL3U9wl7t1"
+      "password": "JU2q16VbzePsdasZEbPXWT"
     },
     {
       "type": "selector",
