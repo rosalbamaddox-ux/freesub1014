@@ -14,6 +14,30 @@
     {
       "type": "vless",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 02 - xiaohe",
+      "server": "91.108.189.10",
+      "server_port": 443,
+      "uuid": "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81",
+      "tls": {
+        "enabled": true,
+        "server_name": "91-108-189-10.sslip.io",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Der0ecA0XVxBF6ZDWRaH2piMh2cuCsDN1zqzr5HDB1M",
+          "short_id": "cf24c8ef2fb0a005"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe",
       "server": "195.123.213.28",
       "server_port": 443,
       "uuid": "02fcc1a4-ee90-4970-8bbb-4ffaa8109d24",
@@ -29,27 +53,6 @@
           "enabled": true,
           "public_key": "NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo",
           "short_id": "5c256336e3b673fa"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 03 - xiaohe",
-      "server": "131.123.13.211",
-      "server_port": 443,
-      "uuid": "d5b9b669-40f8-4cbb-9920-073e63301391",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "fi-sn.shelter-vpn.site",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "g8gZlezEPpy5N3ea8Dp8eYqOjqNrlYbMMltuevOMLSk",
-          "short_id": "fd68f2d46eb72c06"
         }
       }
     },

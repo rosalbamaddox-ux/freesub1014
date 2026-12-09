@@ -33,12 +33,12 @@ proxies:
     headers:
       Host: direct-turkey.gamecenter-apple.info
 - name: 🇹🇷 土耳其 (Turkey) 03 - xiaohe
-  server: 185.71.219.37
+  server: tr.subscriptionservice.ir
   port: 2089
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
+  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
 proxy-groups:
 - name: PROXIES
   type: select
