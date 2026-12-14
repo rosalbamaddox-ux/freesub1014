@@ -6,10 +6,10 @@
     {
       "type": "shadowsocks",
       "tag": "🇮🇷 IR 01 - xiaohe",
-      "server": "272727-uwbsbshsusu-2880000000.kafsh-topakin.ir",
+      "server": "86.54.42.241",
       "server_port": 48768,
       "method": "aes-128-gcm",
-      "password": "yjKmIwJt3VlTKkMZ1h3uCRPqw20rfiva1xFYBzJdhN8="
+      "password": "RY/9NwSEWWyFtWkRFMSS7vyy/K/6kFcrp6/3fK1dtLI="
     },
     {
       "type": "selector",
