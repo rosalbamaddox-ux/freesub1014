@@ -4,20 +4,20 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
-      "server": "155.103.70.195",
-      "server_port": 26779,
-      "uuid": "82648b5b-b01f-4bee-b9dd-260144fe6be4",
-      "security": "auto"
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🇹🇷 土耳其 (Turkey) 02 - xiaohe",
+      "tag": "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
       "server": "tr.subscriptionservice.ir",
       "server_port": 2089,
       "method": "chacha20-ietf-poly1305",
       "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇷 土耳其 (Turkey) 02 - xiaohe",
+      "server": "155.103.70.195",
+      "server_port": 26779,
+      "uuid": "82648b5b-b01f-4bee-b9dd-260144fe6be4",
+      "security": "auto"
     },
     {
       "type": "selector",
