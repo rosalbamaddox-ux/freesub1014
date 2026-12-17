@@ -12,17 +12,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇭 泰国 (Thailand) 02 - xiaohe
-  server: 158.173.247.130
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇭 泰国 (Thailand) 03 - xiaohe
   server: 8.213.215.69
   port: 53612
   udp: true
@@ -33,18 +22,18 @@ proxies:
   network: ws
   ws-opts:
     path: /111
-- name: 🇹🇭 泰国 (Thailand) 04 - xiaohe
-  server: 13.227.65.121
+- name: 🇹🇭 泰国 (Thailand) 03 - xiaohe
+  server: aisplay.ais.co.th
   port: 80
   udp: true
   type: vless
-  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+  uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
   network: ws
   ws-opts:
-    path: /zaya
+    path: /hag
     headers:
-      Host: d18hybc8il36ui.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 05 - xiaohe
+      Host: dqui7e5fwurxg.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 04 - xiaohe
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -64,7 +53,6 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 02 - xiaohe
   - 🇹🇭 泰国 (Thailand) 03 - xiaohe
   - 🇹🇭 泰国 (Thailand) 04 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -74,6 +62,5 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 02 - xiaohe
   - 🇹🇭 泰国 (Thailand) 03 - xiaohe
   - 🇹🇭 泰国 (Thailand) 04 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 05 - xiaohe
 rules:
 - MATCH,PROXIES
