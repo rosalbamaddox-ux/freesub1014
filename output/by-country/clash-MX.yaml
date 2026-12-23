@@ -46,8 +46,8 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇲🇽 墨西哥 (Mexico) 06 - xiaohe
-  server: 151.242.20.6
-  port: 11371
+  server: 151.242.20.8
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -79,6 +79,39 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇲🇽 墨西哥 (Mexico) 09 - xiaohe
+  server: 151.242.20.24
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇲🇽 墨西哥 (Mexico) 10 - xiaohe
+  server: 151.242.20.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇲🇽 墨西哥 (Mexico) 11 - xiaohe
+  server: 151.242.20.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇲🇽 墨西哥 (Mexico) 12 - xiaohe
   server: 151.242.20.34
   port: 52014
   udp: true
@@ -105,6 +138,9 @@ proxy-groups:
   - 🇲🇽 墨西哥 (Mexico) 07 - xiaohe
   - 🇲🇽 墨西哥 (Mexico) 08 - xiaohe
   - 🇲🇽 墨西哥 (Mexico) 09 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 10 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 11 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 12 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -119,5 +155,8 @@ proxy-groups:
   - 🇲🇽 墨西哥 (Mexico) 07 - xiaohe
   - 🇲🇽 墨西哥 (Mexico) 08 - xiaohe
   - 🇲🇽 墨西哥 (Mexico) 09 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 10 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 11 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 12 - xiaohe
 rules:
 - MATCH,PROXIES
