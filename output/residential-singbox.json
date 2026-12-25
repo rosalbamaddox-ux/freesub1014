@@ -4,30 +4,38 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇬🇧 英国 (United Kingdom) 01 (家宽) - xiaohe",
-      "server": "87.82.61.108",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 02 (家宽) - xiaohe",
-      "server": "221.168.46.13",
-      "server_port": 443,
-      "uuid": "a7da2b6b-ae4b-4190-b01b-12595b399c1b",
+      "tag": "🇬🇧 英国 (United Kingdom) 01 (家宽) - xiaohe",
+      "server": "87.82.61.106",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
-          "public_key": "cE6TcI1vtDNH8Qf1Q9bzS3oVb8NZpHcz7X7b9ltBExk",
-          "short_id": "17386762087dee01"
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇯🇵 日本 (Japan) 02 (家宽) - xiaohe",
+      "server": "126.25.69.241",
+      "server_port": 2082,
+      "uuid": "3b819471-cb38-41a8-ad11-81325bc16ee3",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/3b819471-cb38-41a8-ad11-81325bc16ee3-vm",
+        "headers": {
+          "Host": "www.bing.com"
         }
       }
     },
@@ -45,7 +53,7 @@
       "outbounds": [
         "auto",
         "🇬🇧 英国 (United Kingdom) 01 (家宽) - xiaohe",
-        "🇰🇷 韩国 (South Korea) 02 (家宽) - xiaohe",
+        "🇯🇵 日本 (Japan) 02 (家宽) - xiaohe",
         "🇻🇳 越南 (Vietnam) 03 (家宽) - xiaohe"
       ]
     },
@@ -54,7 +62,7 @@
       "tag": "auto",
       "outbounds": [
         "🇬🇧 英国 (United Kingdom) 01 (家宽) - xiaohe",
-        "🇰🇷 韩国 (South Korea) 02 (家宽) - xiaohe",
+        "🇯🇵 日本 (Japan) 02 (家宽) - xiaohe",
         "🇻🇳 越南 (Vietnam) 03 (家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
