@@ -6,10 +6,10 @@
     {
       "type": "shadowsocks",
       "tag": "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - xiaohe",
-      "server": "206.1.96.242",
+      "server": "trtn.fusetea.ir",
       "server_port": 4050,
       "method": "chacha20-ietf-poly1305",
-      "password": "H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA"
+      "password": "0tOUnml_H3lHtCC4DUt6FQIt4V3aU452"
     },
     {
       "type": "selector",
