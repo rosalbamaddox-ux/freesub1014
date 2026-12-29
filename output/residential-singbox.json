@@ -4,37 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 01 (家宽) - xiaohe",
-      "server": "87.82.61.106",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🇹🇷 土耳其 (Turkey) 02 (移动家宽) - xiaohe",
-      "server": "206.1.96.242",
-      "server_port": 4050,
-      "method": "chacha20-ietf-poly1305",
-      "password": "0tOUnml_H3lHtCC4DUt6FQIt4V3aU452"
+      "tag": "🇬🇧 英国 (United Kingdom) 01 (家宽) - xiaohe",
+      "server": "87.82.61.108",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 03 (家宽) - xiaohe",
+      "tag": "🇯🇵 日本 (Japan) 02 (家宽) - xiaohe",
       "server": "126.25.69.241",
       "server_port": 2082,
       "uuid": "3b819471-cb38-41a8-ad11-81325bc16ee3",
@@ -46,7 +25,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe",
       "server": "103.225.22.54",
       "server_port": 56780,
       "uuid": "17e42a50-debe-461d-91ea-0fca3b99fb9f",
@@ -60,66 +39,8 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇳🇬 尼日利亚 (Nigeria) 05 (家宽) R63 - xiaohe",
-      "server": "41.73.0.100",
-      "server_port": 30002,
-      "uuid": "593e6509-248a-4d3f-920d-a6bdd4392578",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.microsoft.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Ytkb0JZAlJT4zYZIuxxvrw2dRNxFZlCXMsJtDaIHAzk",
-          "short_id": "aa54ec35c3f0edd3"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 06 (移动家宽) - xiaohe",
-      "server": "91.108.249.147",
-      "server_port": 8080,
-      "uuid": "62042f4d-edda-48f7-9988-6e4e99c2ee2b",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "igra.njservice.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "rK1-GO3M7h-87QfV7vTL8RrlyAH9YJbYQgAx-czi-gs",
-          "short_id": "4cc13b9ea2272f0e"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇻🇳 越南 (Vietnam) 07 (家宽) - xiaohe",
-      "server": "171.244.33.127",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇻🇳 越南 (Vietnam) 08 (家宽) - xiaohe",
-      "server": "123.31.38.177",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "trojan",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 09 (家宽) - xiaohe",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaohe",
       "server": "iikk.j7qe.47mb.a.rros.cc",
       "server_port": 9444,
       "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
@@ -130,19 +51,23 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇻🇳 越南 (Vietnam) 05 (家宽) - xiaohe",
+      "server": "123.31.38.177",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇬🇧 英国 (United Kingdom) 01 (家宽) - xiaohe",
-        "🇹🇷 土耳其 (Turkey) 02 (移动家宽) - xiaohe",
-        "🇯🇵 日本 (Japan) 03 (家宽) - xiaohe",
-        "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe",
-        "🇳🇬 尼日利亚 (Nigeria) 05 (家宽) R63 - xiaohe",
-        "🇵🇱 波兰 (Poland) 06 (移动家宽) - xiaohe",
-        "🇻🇳 越南 (Vietnam) 07 (家宽) - xiaohe",
-        "🇻🇳 越南 (Vietnam) 08 (家宽) - xiaohe",
-        "🇹🇼 中国台湾 (Taiwan) 09 (家宽) - xiaohe"
+        "🇯🇵 日本 (Japan) 02 (家宽) - xiaohe",
+        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe",
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaohe",
+        "🇻🇳 越南 (Vietnam) 05 (家宽) - xiaohe"
       ]
     },
     {
@@ -150,14 +75,10 @@
       "tag": "auto",
       "outbounds": [
         "🇬🇧 英国 (United Kingdom) 01 (家宽) - xiaohe",
-        "🇹🇷 土耳其 (Turkey) 02 (移动家宽) - xiaohe",
-        "🇯🇵 日本 (Japan) 03 (家宽) - xiaohe",
-        "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe",
-        "🇳🇬 尼日利亚 (Nigeria) 05 (家宽) R63 - xiaohe",
-        "🇵🇱 波兰 (Poland) 06 (移动家宽) - xiaohe",
-        "🇻🇳 越南 (Vietnam) 07 (家宽) - xiaohe",
-        "🇻🇳 越南 (Vietnam) 08 (家宽) - xiaohe",
-        "🇹🇼 中国台湾 (Taiwan) 09 (家宽) - xiaohe"
+        "🇯🇵 日本 (Japan) 02 (家宽) - xiaohe",
+        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe",
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaohe",
+        "🇻🇳 越南 (Vietnam) 05 (家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -12,30 +12,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇪🇬 埃及 (Egypt) 02 - xiaohe
-  server: 87.83.235.16
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇪🇬 埃及 (Egypt) 03 - xiaohe
-  server: 87.83.235.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇪🇬 埃及 (Egypt) 04 - xiaohe
   server: 87.83.235.7
   port: 52014
   udp: true
@@ -48,7 +24,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇪🇬 埃及 (Egypt) 05 - xiaohe
+- name: 🇪🇬 埃及 (Egypt) 03 - xiaohe
   server: 87.83.235.17
   port: 1270
   udp: true
@@ -59,9 +35,22 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇪🇬 埃及 (Egypt) 06 - xiaohe
-  server: 87.83.235.8
-  port: 1270
+- name: 🇪🇬 埃及 (Egypt) 04 - xiaohe
+  server: 87.83.235.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇪🇬 埃及 (Egypt) 05 - xiaohe
+  server: 87.83.235.6
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -70,7 +59,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇪🇬 埃及 (Egypt) 07 - xiaohe
+- name: 🇪🇬 埃及 (Egypt) 06 - xiaohe
   server: 87.83.235.15
   port: 11371
   udp: true
@@ -81,19 +70,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇪🇬 埃及 (Egypt) 08 - xiaohe
-  server: 72.56.247.88
-  port: 457
-  udp: true
-  type: vless
-  uuid: 1b8a3382-bd9c-4d7b-9975-ee45e7b4590b
-  tls: true
-  servername: s12.24buratino.ru
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: buratino
 proxy-groups:
 - name: PROXIES
   type: select
@@ -105,8 +81,6 @@ proxy-groups:
   - 🇪🇬 埃及 (Egypt) 04 - xiaohe
   - 🇪🇬 埃及 (Egypt) 05 - xiaohe
   - 🇪🇬 埃及 (Egypt) 06 - xiaohe
-  - 🇪🇬 埃及 (Egypt) 07 - xiaohe
-  - 🇪🇬 埃及 (Egypt) 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -118,7 +92,5 @@ proxy-groups:
   - 🇪🇬 埃及 (Egypt) 04 - xiaohe
   - 🇪🇬 埃及 (Egypt) 05 - xiaohe
   - 🇪🇬 埃及 (Egypt) 06 - xiaohe
-  - 🇪🇬 埃及 (Egypt) 07 - xiaohe
-  - 🇪🇬 埃及 (Egypt) 08 - xiaohe
 rules:
 - MATCH,PROXIES
