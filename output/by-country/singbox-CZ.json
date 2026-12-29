@@ -77,21 +77,20 @@
     {
       "type": "vless",
       "tag": "🇨🇿 捷克 (Czech) 06 - xiaohe",
-      "server": "46.28.70.173",
-      "server_port": 443,
-      "uuid": "2a32bb23-ba3c-4c61-a6ae-0a13bea2e347",
-      "flow": "xtls-rprx-vision",
+      "server": "81.2.237.88",
+      "server_port": 8443,
+      "uuid": "01446051-b2fc-4f3d-a85c-7c211e6d5da9",
       "tls": {
         "enabled": true,
-        "server_name": "www.ubuntu.com",
+        "server_name": "arubcheck2.footballfantasyforum.com",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "AYWmPXv5wk39DJWgeWDYrgcDRahsirUaLmyVYGS_qTY",
-          "short_id": "2c15383bd35ced09"
         }
       }
     },
