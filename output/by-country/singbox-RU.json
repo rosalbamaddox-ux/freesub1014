@@ -51,7 +51,7 @@
       "server": "130.49.189.158",
       "server_port": 43558,
       "method": "chacha20-ietf-poly1305",
-      "password": "55ub+lyYuq8AkpaXNn57tMuwQySxlVjn8Bb3nQVXJq4="
+      "password": "Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk="
     },
     {
       "type": "vless",
@@ -65,7 +65,7 @@
         "server_name": "bcd707t.es21.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": ""
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -77,44 +77,41 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 06 - xiaohe",
-      "server": "xinnusvpn.duckdns.org",
-      "server_port": 8443,
-      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
+      "server": "94.228.173.228",
+      "server_port": 443,
+      "uuid": "70dbe40d-1974-49ab-a293-cf6063298321",
       "tls": {
         "enabled": true,
-        "server_name": "xinnusvpn.duckdns.org",
-        "insecure": false,
+        "server_name": "90ac46t.msk1.safetunn.shop",
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/wsnl",
-        "headers": {
-          "Host": "xinnusvpn.duckdns.org"
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24",
+          "short_id": "ec25ece1e3a2ca63"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 07 - xiaohe",
-      "server": "185.223.57.104",
+      "server": "72.56.38.83",
       "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "uuid": "1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "9a7c6ct.msk5.hopnode.icu",
+        "server_name": "absolute-disaster.org",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4",
-          "short_id": "2c88f347d4db6b6c"
+          "public_key": "ZzIetLcQtENjIXQ9XZqFo8p3J81p8Emj0wi51Uy07n8",
+          "short_id": ""
         }
       }
     },

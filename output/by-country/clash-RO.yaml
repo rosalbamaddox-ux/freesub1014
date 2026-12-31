@@ -5,27 +5,60 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇴 罗马尼亚 (Romania) 01 - xiaohe
-  server: 172.111.130.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇷🇴 罗马尼亚 (Romania) 02 - xiaohe
-  server: 149.102.239.195
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇷🇴 罗马尼亚 (Romania) 03 - xiaohe
   server: 172.111.130.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇷🇴 罗马尼亚 (Romania) 02 - xiaohe
+  server: 172.111.130.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇷🇴 罗马尼亚 (Romania) 03 - xiaohe
+  server: 149.102.239.195
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇷🇴 罗马尼亚 (Romania) 04 - xiaohe
+  server: 172.111.130.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇷🇴 罗马尼亚 (Romania) 05 - xiaohe
+  server: 172.111.130.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇷🇴 罗马尼亚 (Romania) 06 - xiaohe
+  server: 172.111.130.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇷🇴 罗马尼亚 (Romania) 07 - xiaohe
   server: 172.111.130.7
   port: 52014
   udp: true
@@ -38,39 +71,49 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: firefox
-- name: 🇷🇴 罗马尼亚 (Romania) 05 - xiaohe
-  server: 172.111.130.8
-  port: 1270
+- name: 🇷🇴 罗马尼亚 (Romania) 08 - xiaohe
+  server: 82.117.87.103
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
   tls: true
-  servername: xmfhlpy.com
+  servername: de9-ru.node.aleque-cdn.net
   skip-cert-verify: false
-- name: 🇷🇴 罗马尼亚 (Romania) 06 - xiaohe
-  server: 172.111.130.6
-  port: 11371
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /entry/aleque/de9
+    headers:
+      Host: de9-ru.node.aleque-cdn.net
+- name: 🇷🇴 罗马尼亚 (Romania) 09 - xiaohe
+  server: 178.236.254.198
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
   tls: true
-  servername: xmfhlpy.com
+  servername: nl4-ru.node.aleque-cdn.net
   skip-cert-verify: false
-- name: 🇷🇴 罗马尼亚 (Romania) 07 - xiaohe
-  server: 172.111.130.15
-  port: 11371
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /entry/aleque/nl4
+    headers:
+      Host: nl4-ru.node.aleque-cdn.net
+- name: 🇷🇴 罗马尼亚 (Romania) 10 - xiaohe
+  server: 85.90.196.146
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: e9c74198-8649-48c3-af41-6b9463d2f8c9
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: x2ZB8fQ2tcPnrJGKwEeoLDsaiMdqXoVkvetGuSyjngI
+    short-id: 01312a10bde874ca
+  servername: www.ubuntu.com
+  client-fingerprint: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -83,6 +126,9 @@ proxy-groups:
   - 🇷🇴 罗马尼亚 (Romania) 05 - xiaohe
   - 🇷🇴 罗马尼亚 (Romania) 06 - xiaohe
   - 🇷🇴 罗马尼亚 (Romania) 07 - xiaohe
+  - 🇷🇴 罗马尼亚 (Romania) 08 - xiaohe
+  - 🇷🇴 罗马尼亚 (Romania) 09 - xiaohe
+  - 🇷🇴 罗马尼亚 (Romania) 10 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -95,5 +141,8 @@ proxy-groups:
   - 🇷🇴 罗马尼亚 (Romania) 05 - xiaohe
   - 🇷🇴 罗马尼亚 (Romania) 06 - xiaohe
   - 🇷🇴 罗马尼亚 (Romania) 07 - xiaohe
+  - 🇷🇴 罗马尼亚 (Romania) 08 - xiaohe
+  - 🇷🇴 罗马尼亚 (Romania) 09 - xiaohe
+  - 🇷🇴 罗马尼亚 (Romania) 10 - xiaohe
 rules:
 - MATCH,PROXIES
