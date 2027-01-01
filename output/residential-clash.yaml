@@ -4,32 +4,20 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇬🇧 英国 (United Kingdom) 01 (家宽) - xiaohe
-  server: 87.82.61.106
-  port: 52014
+- name: 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  server: 216.36.88.142
+  port: 8388
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
-  server: 209.9.201.184
-  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: FDHycOG4EDwzzG2x
+- name: 🇬🇧 英国 (United Kingdom) 02 (家宽) - xiaohe
+  server: 87.82.61.108
+  port: 19999
   udp: true
-  type: vless
-  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: k3nlGRWkGBxBsj97xuUU2n50Z2tcSpwVwp343h-6f3A
-    short-id: e9d638b375f67e5b
-  servername: fastcdn.hoyoverse.com
-  client-fingerprint: ios
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe
   server: 1.165.0.22
   port: 443
@@ -43,13 +31,19 @@ proxies:
     short-id: 586d97f1697041
   servername: fastcdn.hoyoverse.com
   client-fingerprint: ios
-- name: 🇰🇷 韩国 (South Korea) 04 (家宽) - xiaohe
-  server: 107.174.178.50
-  port: 10093
+- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
+  server: 42.200.230.114
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: zbks5bFgbYeSpZyEQ6QY0Xiw
+  type: vless
+  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 9yekigKaUTSYpxtiZ0LFCP7Axfy9s-TCHhX4wY0lZGA
+    short-id: f3d8f175622f37
+  servername: fastcdn.hoyoverse.com
+  client-fingerprint: ios
 - name: 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaohe
   server: 103.225.22.54
   port: 56780
@@ -76,15 +70,8 @@ proxies:
     short-id: 67e88077ab331caa
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇻🇳 越南 (Vietnam) 07 (家宽) - xiaohe
-  server: 123.31.38.177
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇭🇰 中国香港 (Hong Kong) 08 (家宽) - xiaohe
-  server: 42.200.230.114
+- name: 🇭🇰 中国香港 (Hong Kong) 07 (家宽) - xiaohe
+  server: 209.9.201.184
   port: 443
   udp: true
   type: vless
@@ -92,8 +79,8 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 9yekigKaUTSYpxtiZ0LFCP7Axfy9s-TCHhX4wY0lZGA
-    short-id: f3d8f175622f37
+    public-key: k3nlGRWkGBxBsj97xuUU2n50Z2tcSpwVwp343h-6f3A
+    short-id: e9d638b375f67e5b
   servername: fastcdn.hoyoverse.com
   client-fingerprint: ios
 proxy-groups:
@@ -101,26 +88,24 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇬🇧 英国 (United Kingdom) 01 (家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 02 (家宽) - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe
-  - 🇰🇷 韩国 (South Korea) 04 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - xiaohe
-  - 🇻🇳 越南 (Vietnam) 07 (家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 08 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 07 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇬🇧 英国 (United Kingdom) 01 (家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 02 (家宽) - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe
-  - 🇰🇷 韩国 (South Korea) 04 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - xiaohe
-  - 🇻🇳 越南 (Vietnam) 07 (家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 08 (家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 07 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
