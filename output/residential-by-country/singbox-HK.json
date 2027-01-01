@@ -6,7 +6,7 @@
     {
       "type": "vless",
       "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe",
-      "server": "42.200.230.114",
+      "server": "209.9.201.184",
       "server_port": 443,
       "uuid": "6fd67056-b936-4e7c-bf43-fc4b69c965d8",
       "flow": "xtls-rprx-vision",
@@ -19,8 +19,8 @@
         },
         "reality": {
           "enabled": true,
-          "public_key": "9yekigKaUTSYpxtiZ0LFCP7Axfy9s-TCHhX4wY0lZGA",
-          "short_id": "f3d8f175622f37"
+          "public_key": "k3nlGRWkGBxBsj97xuUU2n50Z2tcSpwVwp343h-6f3A",
+          "short_id": "e9d638b375f67e5b"
         }
       }
     },
@@ -42,7 +42,7 @@
     {
       "type": "vless",
       "tag": "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe",
-      "server": "209.9.201.184",
+      "server": "42.200.230.114",
       "server_port": 443,
       "uuid": "6fd67056-b936-4e7c-bf43-fc4b69c965d8",
       "flow": "xtls-rprx-vision",
@@ -55,8 +55,8 @@
         },
         "reality": {
           "enabled": true,
-          "public_key": "k3nlGRWkGBxBsj97xuUU2n50Z2tcSpwVwp343h-6f3A",
-          "short_id": "e9d638b375f67e5b"
+          "public_key": "9yekigKaUTSYpxtiZ0LFCP7Axfy9s-TCHhX4wY0lZGA",
+          "short_id": "f3d8f175622f37"
         }
       }
     },

@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇷🇴 罗马尼亚 (Romania) 01 - xiaohe",
-      "server": "172.111.130.9",
+      "server": "172.111.130.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -22,7 +22,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇷🇴 罗马尼亚 (Romania) 03 - xiaohe",
-      "server": "172.111.130.18",
+      "server": "172.111.130.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -39,7 +39,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "edge"
         },
         "reality": {
           "enabled": true,
@@ -49,8 +49,21 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇷🇴 罗马尼亚 (Romania) 05 - xiaohe",
+      "server": "172.111.130.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 06 - xiaohe",
       "server": "172.111.130.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -71,41 +84,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 06 - xiaohe",
-      "server": "172.111.130.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇷🇴 罗马尼亚 (Romania) 07 - xiaohe",
-      "server": "172.111.130.16",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 08 - xiaohe",
       "server": "172.111.130.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -117,21 +96,8 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 09 - xiaohe",
-      "server": "172.111.130.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 10 - xiaohe",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 08 - xiaohe",
       "server": "178.236.254.198",
       "server_port": 443,
       "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
@@ -157,6 +123,19 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 09 - xiaohe",
+      "server": "172.111.130.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -169,8 +148,7 @@
         "🇷🇴 罗马尼亚 (Romania) 06 - xiaohe",
         "🇷🇴 罗马尼亚 (Romania) 07 - xiaohe",
         "🇷🇴 罗马尼亚 (Romania) 08 - xiaohe",
-        "🇷🇴 罗马尼亚 (Romania) 09 - xiaohe",
-        "🇷🇴 罗马尼亚 (Romania) 10 - xiaohe"
+        "🇷🇴 罗马尼亚 (Romania) 09 - xiaohe"
       ]
     },
     {
@@ -185,8 +163,7 @@
         "🇷🇴 罗马尼亚 (Romania) 06 - xiaohe",
         "🇷🇴 罗马尼亚 (Romania) 07 - xiaohe",
         "🇷🇴 罗马尼亚 (Romania) 08 - xiaohe",
-        "🇷🇴 罗马尼亚 (Romania) 09 - xiaohe",
-        "🇷🇴 罗马尼亚 (Romania) 10 - xiaohe"
+        "🇷🇴 罗马尼亚 (Romania) 09 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

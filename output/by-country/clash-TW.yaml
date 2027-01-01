@@ -23,24 +23,17 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇼 中国台湾 (Taiwan) 03 - xiaohe
-  server: 151.242.189.2
-  port: 8443
+  server: 136.176.200.15
+  port: 11371
   udp: true
-  type: vless
-  uuid: e99235e6-0ee7-4594-a773-f81babf69c23
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: vps.gwaa.cc
-  skip-cert-verify: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇹🇼 中国台湾 (Taiwan) 04 - xiaohe
-  server: 160.187.100.109
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 127.0.0.1
-  skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 05 - xiaohe
   server: 35.236.181.93
   port: 443
   udp: true
@@ -53,6 +46,16 @@ proxies:
     short-id: af7c64
   servername: www.apple.com
   client-fingerprint: chrome
+- name: 🇹🇼 中国台湾 (Taiwan) 05 - xiaohe
+  server: 151.242.189.2
+  port: 8443
+  udp: true
+  type: vless
+  uuid: e99235e6-0ee7-4594-a773-f81babf69c23
+  flow: xtls-rprx-vision
+  tls: true
+  servername: vps.gwaa.cc
+  skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 06 - xiaohe
   server: 130.94.36.68
   port: 443
